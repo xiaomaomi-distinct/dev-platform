@@ -1,0 +1,4 @@
+.claude-plugin/cache/
+*.tmp
+.DS_Store
+Thumbs.db
